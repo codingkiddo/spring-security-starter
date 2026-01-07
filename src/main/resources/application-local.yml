@@ -1,0 +1,6 @@
+app:
+  security:
+    local-jwt:
+      issuer: "codingkiddo-local"
+      access-token-ttl-seconds: 900
+      refresh-token-ttl-seconds: 1209600
